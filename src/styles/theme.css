@@ -1,0 +1,29 @@
+/* ───────────────────────────────────────────────────────────
+   THE WEDDING JACKPOT — design tokens. Adjust the look here.
+   ─────────────────────────────────────────────────────────── */
+:root {
+  --burgundy: #5a0f1c;
+  --burgundy-deep: #2a060c;
+  --burgundy-night: #140306;
+  --black: #090605;
+  --emerald: #0f5a3e;
+  --emerald-deep: #05281b;
+  --gold: #c9a24e;
+  --gold-light: #f3dc9a;
+  --gold-pale: #fff1c8;
+  --gold-deep: #8a6320;
+  --ivory: #efe3c4;
+  --paper: #f2e7cb;
+  --ink: #4a0c17;
+  --mahogany: #3b1308;
+
+  --gold-foil: linear-gradient(100deg, #8a6320 0%, #f3dc9a 22%, #c9a24e 40%, #fff1c8 52%, #a77a24 70%, #e8c97a 88%, #8a6320 100%);
+
+  --f-display: 'Limelight', 'Bodoni Moda', serif;
+  --f-serif: 'Bodoni Moda', 'Didot', 'Times New Roman', serif;
+  --f-deco: 'Poiret One', 'Josefin Sans', sans-serif;
+  --f-italic: 'Cormorant Garamond', 'Garamond', serif;
+
+  --grain: 0.09; /* film grain strength */
+  --ease-cine: cubic-bezier(0.7, 0, 0.2, 1);
+}
